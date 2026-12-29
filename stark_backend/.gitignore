@@ -1,0 +1,4 @@
+node_modules
+.env
+poster-cache.json
+*.log
