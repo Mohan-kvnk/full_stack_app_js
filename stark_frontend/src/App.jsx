@@ -52,7 +52,7 @@ export default function App() {
       setMovies(moviesData);
     } catch {
       setApiError(
-        `Could not connect to backend at ${API_BASE}. Make sure stark_backend is running.`
+        `Could not connect to backend at ${API_BASE}. Make sure that stark_backend is running.`
       );
     } finally {
       setLoading(false);
@@ -197,7 +197,7 @@ export default function App() {
 
       <header className="hero">
         <div className="hero-inner">
-          <div className="brand-badge">MCU &amp; LEGACY CATALOG</div>
+          <div className="brand-badge">MCU LEGACY CATALOG</div>
           <h1 className="hero-title">
             MARVEL <span>VAULT</span>
           </h1>
@@ -363,7 +363,7 @@ export default function App() {
               <div className="empty-state">
                 <h2>No Marvel movies matched</h2>
                 <p>
-                  Try searching for &ldquo;Spider-Man&rdquo;, &ldquo;Russo&rdquo;, &ldquo;2026&rdquo;,
+                  Try searching for &ldquo;Spider-Man&rdquo;, &ldquo;tony-stark&rdquo;, &ldquo;2026&rdquo;,
                   or clear your filters.
                 </p>
                 <button type="button" className="primary-btn" onClick={resetFilters}>
